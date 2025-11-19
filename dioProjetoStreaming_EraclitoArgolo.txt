@@ -1,0 +1,3 @@
+CREATE (Ator {id_Ator: "", nome: ""})-[:ATUOU {nome_Personagem: ""}]->(Episodio {id_Episodio: "", nro_Episodio: "", titulo: ""})<-[:TEM_EPISODIO]-({nro_Temporada: "", titulo: ""})<-[:TEM_TEMPORADA]-(Serie {id_Serie: "", titulo: "", inicio_Ano: "", fim_Ano: ""})<-[:ASSISTIU {timestamp: "", avaliacao: "", progresso: ""}]-(Usuario {`idUsuario `: "", nome_Usuario: "", localizacao: ""})-[:ASSISTIU {` timestamp`: "", avaliacao: "", progresso: ""}]->(Filme {id_Filme: "", titulo: "", ano_Estreia: "", duracao: ""})-[:TEM_GENERO]->(Genero {nome: ""})<-[:GOSTA]-(Usuario)-[:SEGUE {DESDE: ""}]->(Usuario),
+(Serie)-[:TEM_GENERO]->(Genero),
+(Ator)-[:ATUOU {nome_Personagem: ""}]->(Filme)<-[:DIRIGIU]-({id_Diretor: "", nome: ""})-[:DIRIGIU]->(Episodio)
